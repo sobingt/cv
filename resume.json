@@ -4,17 +4,17 @@
     "education": "Bachelor of Engineering ",
     "projects": "Summary",
     "awards": "",
-    "work": "Learning Experience",
+    "work": "Experience",
     "skills": "Skills"
   },
   "basics": {
     "name": "Sobin George Thomas",
     "email": "sobingt@gmail.com",
-    "phone": "8097415085",
     "location": {
-      "address": "Mumbai, India"
+      "address": "Dubai, UAE"
     },
-    "website": "sobingt.com"
+    "website": "linkedin.com/in/sobingt",
+    "github": "github.com/sobingt"
   },
   "education": [
     {
@@ -29,15 +29,99 @@
   ],
   "work": [
     {
+      "company": "ArkOne",
+      "position": "Co-Founder",
+      "location": "Dubai, UAE and Mumbai, India",
+      "startDate": "Jan 2023",
+      "endDate": "Present",
+      "website": "",
+      "highlights": [
+        "Founded an AI engineering company that is an OpenAI Select Partner and an Anthropic Partner, building AI agents that run in production for companies.",
+        "Leads OneOS, a family of agentic business applications on one shared agent foundation: ArkOne Brain (a company knowledge and decision workspace), ArkOne Booking (agentic scheduling), Content OS (brand-aware documents), Communication Desk (one agent deployed across WhatsApp, Instagram, email, phone and web) and AI WhatsApp, with AI Mail, Phone and Meetings to follow.",
+        "Created the Black Book method: map an organisation's whole business flow, find where AI saves time, and set what to build first.",
+        "OpenWard (pro bono, open source): AI tools for charity hospitals in India, such as discharge summaries, digital patient registers and public insurance claim checks, on open models that run inside the hospital.",
+        "AI for Good: Districts (pro bono, open source): working with the Chief Development Officer of Chandauli district (Uttar Pradesh) and Guntur Municipal Corporation (Andhra Pradesh) on a Jan Seva Black Book for each office, open-source tools on government servers, staff training, and a policy paper with the officers and an academic partner."
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "position": "Codex Ambassador",
+      "location": "Dubai, UAE",
+      "startDate": "Dec 2026",
+      "endDate": "Present",
+      "website": "",
+      "highlights": [
+        "Selected for OpenAI's six-month Codex Ambassador Program, representing the Dubai developer community."
+      ]
+    },
+    {
+      "company": "Keemakr",
+      "position": "Architect and Engineering Lead",
+      "location": "Remote",
+      "startDate": "Jun 2026",
+      "endDate": "Present",
+      "website": "",
+      "highlights": [
+        "Designed Keemakr, a multi-agent AI operator now in production: one assistant hands each request to specialist agents for sales, marketing, operations and finance, working inside the software a business already uses.",
+        "Architecture: one core that holds permissions, approvals and credentials; a marketplace of agents and connectors installed per department; one shared contract for web, desktop and mobile apps.",
+        "Safety by design: agents run in simulation and say why when a connector is missing, every write to a live record waits for human approval, and every write is keyed and read back."
+      ]
+    },
+    {
+      "company": "BoomerangFX",
+      "position": "Engineering Lead",
+      "location": "Remote",
+      "startDate": "2026",
+      "endDate": "Present",
+      "website": "",
+      "highlights": [
+        "Leads engineering for an EMR and practice-management platform for aesthetic clinics: built the EMR and practice software and deployed AI into it."
+      ]
+    },
+    {
+      "company": "Multiple Companies",
+      "position": "Tech Consultant",
+      "location": "Remote",
+      "startDate": "Dec 2020",
+      "endDate": "Dec 2022",
+      "website": "",
+      "highlights": [
+        "Closely working on multiple technical projects on a contract basis to deploy high scale software and AI solutions for companies in domain of B2B SaaS, Gaming, Lending, Payment and so on like Dream11, Batch, Rebel Network, Connectplus, Ingenico ePayments."
+      ]
+    },
+    {
+      "company": "Bit Brothers",
+      "position": "Director of Technology",
+      "location": "Mumbai, India",
+      "startDate": "Jan 2013",
+      "endDate": "Dec 2020",
+      "website": "",
+      "highlights": [
+        "We at Bit Brothers are a small global team of seasoned product managers, data scientists, data engineers, developers, and designers, ready to help build B2B SaaS Company."
+      ]
+    },
+    {
+      "company": "Vista Rooms",
+      "position": "Senior Product and Technology Manager - Consulting",
+      "location": "Mumbai, India",
+      "startDate": "March 2019",
+      "endDate": "December 2019",
+      "website": "",
+      "highlights": [
+        "Vista Rooms is South Asia's largest network of luxury homes. Choose from 100+ luxury villas trusted by over 150,000 customers."
+      ]
+    },
+    {
       "company": "Documint.ai ",
       "location": "Mumbai, India",
       "website": "",
-      "endDate": "Present",
+      "endDate": "Dec 2019",
       "highlights": [
         "Documint.ai is a smart cloud-based solution enabling organizations to convert documents (e.g., invoices, receipts, KYC papers) into structured spreadsheet data leveraging neural network, artificial intelligence, and machine learning to improve speed and accuracy with every document it scans.",
-        "Documint.ai also got selected as one of the Top 5 innovative startups by Samsung, South Korea. Also got mentored and trained for two weeks by Korean data scientists at IIIT, Bangalore. Video link to the product http://bit.ly/docaiv2 ."
+        "Documint.ai also got selected as one of the Top 5 innovative startups by Samsung, South Korea. Also got mentored and trained for two weeks by Korean data scientists at IIIT, Bangalore. Video link to the product http://bit.ly/docaiv2 .",
+        "The technology was sold in 2020."
       ],
-      "position": "Founder and Chief Data Scientist. ",
+      "position": "Founder and Chief Data Scientist",
       "startDate": "March 2018"
     },
     {
@@ -143,82 +227,93 @@
   ],
   "skills": [
     {
-      "level": "",
+      "name": "AI engineering",
       "keywords": [
+        "Multi-agent systems",
+        "LLM agents",
+        "MCP",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "AI platforms",
+      "keywords": [
+        "OpenAI API",
+        "Claude API",
+        "open models (Qwen, AI4Bharat)"
+      ]
+    },
+    {
+      "name": "Programming Language",
+      "keywords": [
+        "TypeScript",
         "Javascript",
         "Python",
         "C++",
         "R",
         "PHP",
-        "Bash",
-        "HTML5",
-        "CSS3"
-      ],
-      "name": "Programming Language "
+        "Bash"
+      ]
     },
     {
+      "name": "Databases",
       "keywords": [
-        "MySQL",
         "Postgresql",
+        "MySQL",
         "MongoDB",
         "Redis",
         "SQLite",
         "Neo4J"
-      ],
-      "name": "Databases"
+      ]
     },
     {
+      "name": "Data Science",
       "keywords": [
         "Machine Learning",
-        "Data Visualization",
-        "Modeling",
         "Deep Learning",
-        "Debugging"
-      ],
-      "name": "Data Science"
+        "Data Visualization",
+        "Modeling"
+      ]
     },
     {
+      "name": "Frameworks & Libraries",
       "keywords": [
-        "Nodejs",
-        "jQuery",
+        "Next.js",
         "React",
-        "Angular",
+        "Nodejs",
         "TensorFlow",
         "Keras",
         "D3"
-      ],
-      "name": "Frameworks & Libraries"
+      ]
     },
     {
+      "name": "Tools and clouds",
       "keywords": [
         "Docker",
         "Kubernetes",
         "RabbitMQ",
-        "ZeroMQ"
-      ],
-      "name": "Tools"
-    },
-    {
-      "keywords": [
+        "Vercel",
         "Amazon Web Service",
         "Google Cloud"
-      ],
-      "name": "Public clouds"
+      ]
     },
     {
+      "name": "Information security",
       "keywords": [
         "PCI-DSS",
         "CISA",
         "OWASP"
-      ],
-      "name": "Information security"
+      ]
     },
     {
+      "name": "Languages",
       "keywords": [
-        "Blockchain",
-        "Cryptography"
-      ],
-      "name": "Other interests"
+        "English",
+        "Malayalam",
+        "Hindi",
+        "Marathi (limited)",
+        "Japanese (limited)"
+      ]
     }
   ],
   "projects": [
@@ -226,7 +321,7 @@
       "keywords": [
         null
       ],
-      "description": "A data-driven entrepreneur experienced in all aspects of business formation,  product management, operation, finance, and management. A visionary product developer with in-depth education in research and data. Effective communicator and motivator who identifies and leverages assets in teammates to reach organizational goals. A relentless optimist who believes there is no failure, only feedback. "
+      "description": "Engineer and founder who builds AI systems that do real work inside organisations. Designed Keemakr, a multi-agent AI operator now in production, and leads engineering at BoomerangFX, an EMR and practice-management platform for aesthetic clinics. Co-founder of ArkOne, an OpenAI Select Partner and Anthropic Partner, and OpenAI Codex Ambassador for Dubai. Runs pro bono, open-source AI work for charity hospitals and local government in India. Building software since 2009."
     }
   ],
   "awards": [
@@ -245,5 +340,35 @@
     "education",
     "skills",
     "awards"
+  ],
+  "certificates": [
+    {
+      "issuer": "Anthropic",
+      "name": "Claude Certified Architect – Professional"
+    },
+    {
+      "issuer": "Anthropic",
+      "name": "Claude Certified Architect – Foundations"
+    },
+    {
+      "issuer": "OpenAI",
+      "name": "OpenAI Technical Practitioner"
+    },
+    {
+      "issuer": "OpenAI",
+      "name": "API Deployment Practitioner"
+    },
+    {
+      "issuer": "OpenAI",
+      "name": "ChatGPT Deployment Practitioner"
+    },
+    {
+      "issuer": "OpenAI",
+      "name": "OpenAI Cyber Solutions Practitioner"
+    },
+    {
+      "issuer": "OpenAI",
+      "name": "OpenAI Consultative Solutions Practitioner"
+    }
   ]
 }
