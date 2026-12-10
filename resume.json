@@ -37,7 +37,8 @@
       "website": "",
       "highlights": [
         "Founded an AI engineering company that is an OpenAI Select Partner and an Anthropic Partner, building AI agents that run in production for companies.",
-        "Leads OneOS, a family of agentic business applications on one shared agent foundation: ArkOne Brain (a company knowledge and decision workspace), ArkOne Booking (agentic scheduling), Content OS (brand-aware documents), Communication Desk (one agent deployed across WhatsApp, Instagram, email, phone and web) and AI WhatsApp, with AI Mail, Phone and Meetings to follow.",
+        "Leads OneOS, ArkOne's family of agentic business applications, each useful on its own and stronger together: ArkOne Brain (company knowledge, memory and decision support), ArkOne Booking (agentic scheduling), Content OS (brand-aware documents), Communication Desk (one agent deployed across WhatsApp, Instagram, email, phone and web) and AI WhatsApp, with AI Mail, Phone and Meetings to follow.",
+        "OneOS shared foundations: permission-aware context, an action layer with approval gates and retries, audit trails and tenant isolation, and model routing that benchmarks small models against frontier models on bounded tasks for quality, latency and cost.",
         "Created the Black Book method: map an organisation's whole business flow, find where AI saves time, and set what to build first.",
         "OpenWard (pro bono, open source): AI tools for charity hospitals in India, such as discharge summaries, digital patient registers and public insurance claim checks, on open models that run inside the hospital.",
         "AI for Good: Districts (pro bono, open source): working with the Chief Development Officer of Chandauli district (Uttar Pradesh) and Guntur Municipal Corporation (Andhra Pradesh) on a Jan Seva Black Book for each office, open-source tools on government servers, staff training, and a policy paper with the officers and an academic partner."
@@ -115,9 +116,9 @@
       "website": "",
       "endDate": "Dec 2019",
       "highlights": [
-        "Documint.ai is a smart cloud-based solution enabling organizations to convert documents (e.g., invoices, receipts, KYC papers) into structured spreadsheet data leveraging neural network, artificial intelligence, and machine learning to improve speed and accuracy with every document it scans.",
-        "Documint.ai also got selected as one of the Top 5 innovative startups by Samsung, South Korea. Also got mentored and trained for two weeks by Korean data scientists at IIIT, Bangalore. Video link to the product http://bit.ly/docaiv2 .",
-        "The technology was sold in 2020."
+        "Built a deep learning model, not OCR rules, that read invoices, KYC papers and other documents with no templates: it learned each layout from one or two samples, built context across the whole document, and handed low-confidence pages to a person.",
+        "Used by banking and large enterprise customers. The technology was sold in 2020.",
+        "Selected as one of the Top 5 innovative startups by Samsung, South Korea, with two weeks of mentoring by Korean data scientists at IIIT Bangalore."
       ],
       "position": "Founder and Chief Data Scientist",
       "startDate": "March 2018"
