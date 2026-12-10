@@ -44,15 +44,13 @@
       ]
     },
     {
-      "company": "OpenAI",
-      "position": "Codex Ambassador",
+      "company": "Codex Ambassador - Dubai",
+      "position": "Six-month ambassador programme",
       "location": "Dubai, UAE",
       "startDate": "Dec 2026",
       "endDate": "Present",
       "website": "",
-      "highlights": [
-        "Selected for OpenAI's six-month Codex Ambassador Program, representing the Dubai developer community."
-      ]
+      "highlights": []
     },
     {
       "company": "Keemakr",
@@ -321,7 +319,7 @@
       "keywords": [
         null
       ],
-      "description": "Engineer and founder who builds AI systems that do real work inside organisations. Designed Keemakr, a multi-agent AI operator now in production, and leads engineering at BoomerangFX, an EMR and practice-management platform for aesthetic clinics. Co-founder of ArkOne, an OpenAI Select Partner and Anthropic Partner, and OpenAI Codex Ambassador for Dubai. Runs pro bono, open-source AI work for charity hospitals and local government in India. Building software since 2009."
+      "description": "Engineer and founder who builds AI systems that do real work inside organisations. Designed Keemakr, a multi-agent AI operator now in production, and leads engineering at BoomerangFX, an EMR and practice-management platform for aesthetic clinics. Co-founder of ArkOne, an OpenAI Select Partner and Anthropic Partner, and Codex Ambassador - Dubai. Runs pro bono, open-source AI work for charity hospitals and local government in India. Building software since 2009."
     }
   ],
   "awards": [
